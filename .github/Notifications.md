@@ -1,63 +1,63 @@
 <!--@en-->
-# Translation test
-This announcement now loads from the new source. If you can read this in your own language, the translated versions are working.
+# Did you know? ♟️
+There are more possible chess games than there are atoms in the observable universe, around 10^120 in total. That number even has its own name: the Shannon number.
 
 <!--@es-->
-# Prueba de traducción
-Este anuncio ahora se carga desde la nueva fuente. Si puedes leer esto en tu propio idioma, las versiones traducidas están funcionando.
+# ¿Sabías que...? ♟️
+Existen más partidas de ajedrez posibles que átomos en el universo observable, alrededor de 10^120 en total. Ese número hasta tiene su propio nombre: el número de Shannon.
 
 <!--@fr-->
-# Test de traduction
-Cette annonce se charge désormais depuis la nouvelle source. Si vous pouvez lire ceci dans votre langue, les versions traduites fonctionnent.
+# Le saviez-vous ? ♟️
+Il existe plus de parties d'échecs possibles que d'atomes dans l'univers observable, environ 10^120 au total. Ce nombre porte même son propre nom : le nombre de Shannon.
 
 <!--@de-->
-# Übersetzungstest
-Diese Ankündigung wird jetzt aus der neuen Quelle geladen. Wenn du dies in deiner eigenen Sprache lesen kannst, funktionieren die übersetzten Versionen.
+# Schon gewusst? ♟️
+Es gibt mehr mögliche Schachpartien als Atome im beobachtbaren Universum, insgesamt etwa 10^120. Diese Zahl hat sogar einen eigenen Namen: die Shannon-Zahl.
 
 <!--@pt-->
-# Teste de tradução
-Este anúncio agora é carregado da nova fonte. Se você consegue ler isto no seu próprio idioma, as versões traduzidas estão funcionando.
+# Você sabia? ♟️
+Existem mais partidas de xadrez possíveis do que átomos no universo observável, cerca de 10^120 no total. Esse número até tem um nome próprio: o número de Shannon.
 
 <!--@ru-->
-# Проверка перевода
-Это объявление теперь загружается из нового источника. Если вы читаете это на своём языке, значит переводы работают.
+# А вы знали? ♟️
+Возможных шахматных партий больше, чем атомов в наблюдаемой Вселенной, всего около 10^120. У этого числа даже есть собственное имя: число Шеннона.
 
 <!--@it-->
-# Test di traduzione
-Questo annuncio ora viene caricato dalla nuova fonte. Se riesci a leggerlo nella tua lingua, le versioni tradotte funzionano.
+# Lo sapevi? ♟️
+Esistono più partite di scacchi possibili che atomi nell'universo osservabile, circa 10^120 in totale. Questo numero ha persino un nome tutto suo: il numero di Shannon.
 
 <!--@pl-->
-# Test tłumaczenia
-To ogłoszenie jest teraz ładowane z nowego źródła. Jeśli czytasz to w swoim języku, przetłumaczone wersje działają.
+# Czy wiesz, że...? ♟️
+Możliwych partii szachowych jest więcej niż atomów w obserwowalnym wszechświecie, w sumie około 10^120. Ta liczba ma nawet własną nazwę: liczba Shannona.
 
 <!--@nl-->
-# Vertalingstest
-Deze aankondiging wordt nu geladen vanuit de nieuwe bron. Als je dit in je eigen taal kunt lezen, werken de vertaalde versies.
+# Wist je dat? ♟️
+Er zijn meer mogelijke schaakpartijen dan atomen in het waarneembare heelal, in totaal ongeveer 10^120. Dat getal heeft zelfs een eigen naam: het Shannon-getal.
 
 <!--@tr-->
-# Çeviri testi
-Bu duyuru artık yeni kaynaktan yükleniyor. Bunu kendi dilinde okuyabiliyorsan, çevrilmiş sürümler çalışıyor.
+# Biliyor muydunuz? ♟️
+Gözlemlenebilir evrendeki atom sayısından daha fazla olası satranç oyunu vardır, toplamda yaklaşık 10^120. Bu sayının kendine ait bir adı bile var: Shannon sayısı.
 
 <!--@zh-->
-# 翻译测试
-此公告现在从新来源加载。如果你能用自己的语言阅读本内容，说明翻译版本正常工作。
+# 你知道吗？♟️
+可能的国际象棋对局比可观测宇宙中的原子还要多，总共约有 10^120 种。这个数字甚至还有自己的名字：香农数。
 
 <!--@ja-->
-# 翻訳テスト
-このお知らせは新しいソースから読み込まれています。これをあなたの言語で読めているなら、翻訳版は正常に動作しています。
+# 知っていましたか？♟️
+可能なチェスの対局数は、観測可能な宇宙にある原子の数よりも多く、合計でおよそ 10^120 通りあります。この数には名前までついていて、「シャノン数」と呼ばれています。
 
 <!--@ko-->
-# 번역 테스트
-이 공지는 이제 새로운 소스에서 불러옵니다. 이 내용을 자신의 언어로 읽을 수 있다면 번역 버전이 정상적으로 작동하는 것입니다.
+# 알고 계셨나요? ♟️
+가능한 체스 대국의 수는 관측 가능한 우주의 원자 수보다 많으며, 모두 합쳐 약 10^120가지에 이릅니다. 이 숫자에는 이름도 있는데, 바로 '섀넌 수'입니다.
 
 <!--@uk-->
-# Перевірка перекладу
-Це оголошення тепер завантажується з нового джерела. Якщо ви читаєте це своєю мовою, переклади працюють.
+# А ви знали? ♟️
+Можливих шахових партій більше, ніж атомів у спостережуваному Всесвіті, загалом близько 10^120. Це число навіть має власну назву: число Шеннона.
 
 <!--@hi-->
-# अनुवाद परीक्षण
-यह घोषणा अब नए स्रोत से लोड हो रही है। यदि आप इसे अपनी भाषा में पढ़ पा रहे हैं, तो अनुवादित संस्करण काम कर रहे हैं।
+# क्या आप जानते हैं? ♟️
+संभावित शतरंज बाज़ियों की संख्या देखे जा सकने वाले ब्रह्मांड के परमाणुओं से भी अधिक है, कुल मिलाकर लगभग 10^120। इस संख्या का तो अपना एक नाम भी है: शैनन संख्या।
 
 <!--@ar-->
-# اختبار الترجمة
-يتم الآن تحميل هذا الإعلان من المصدر الجديد. إذا كنت تستطيع قراءة هذا بلغتك، فإن النسخ المترجمة تعمل.
+# هل كنت تعلم؟ ♟️
+عدد مباريات الشطرنج الممكنة أكبر من عدد الذرات في الكون المرئي، نحو 10^120 تقريبًا. حتى أن لهذا الرقم اسمه الخاص: عدد شانون.

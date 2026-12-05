@@ -1,111 +1,96 @@
+<!--@nocache-->
 <!--@en-->
-### Did you know? ♟️
+### Chess Assist tips
+The stronger the engine, the easier you are to spot. Stockfish 19 plays close to perfect, which also makes it the most detectable. If detection matters, older Stockfish versions play more like a human and draw less attention.
 
-The shortest possible checkmate takes only two moves — "Fool's Mate": 1.f3 e5 2.g4 Qh4#. White opens the diagonal straight to their own king and black's queen walks right in.
-
-Second shortest is "Scholar's Mate" in four moves, targeting the weak f7 pawn. These are basically the "please don't do this" openings every chess teacher warns about on day one.
+The Top 3 Moves feature is Stockfish only. Lozza, Garbochess, BetaFish, and p4wn each return just one line, so the "Arrows shown" slider is hidden for them automatically.
 
 <!--@ar-->
-### هل تعلم؟ ♟️
+### نصائح Chess Assist
+كلما كان المحرك أقوى، أصبح اكتشافك أسهل. يلعب Stockfish 19 بشكل شبه مثالي، مما يجعله أيضاً الأكثر قابلية للكشف. إذا كان الكشف يهمك، فإن إصدارات Stockfish الأقدم تلعب بأسلوب أقرب إلى البشر وتجذب انتباهاً أقل.
 
-أقصر كش مات ممكن يحصل في نقلتين فقط — "مات الأحمق": 1.f3 e5 2.g4 Qh4#. الأبيض يفتح القطر مباشرةً إلى ملكه، ووزير الأسود يدخل من الباب.
-
-ثاني أقصر هو "مات الراعي" في أربع نقلات، ويستهدف البيدق الضعيف على f7. هذه هي الافتتاحيات التي يحذّرك منها كل مدرّب شطرنج في أول يوم بعبارة "أرجوك لا تفعل هذا".
+ميزة "أفضل 3 نقلات" متاحة مع Stockfish فقط. محركات Lozza و Garbochess و BetaFish و p4wn تعيد خطاً واحداً فقط، لذا يُخفى شريط "عدد الأسهم المعروضة" تلقائياً معها.
 
 <!--@de-->
-### Wusstest du schon? ♟️
+### Chess-Assist-Tipps
+Je stärker die Engine, desto leichter wirst du erkannt. Stockfish 19 spielt fast perfekt, was ihn gleichzeitig am auffälligsten macht. Wenn Entdeckung ein Thema ist, spielen ältere Stockfish-Versionen menschlicher und ziehen weniger Aufmerksamkeit auf sich.
 
-Das kürzestmögliche Schachmatt dauert nur zwei Züge — das "Narrenmatt": 1.f3 e5 2.g4 Qh4#. Weiß öffnet die Diagonale direkt zum eigenen König, und die schwarze Dame spaziert geradewegs hinein.
-
-Das zweitkürzeste ist das "Schäfermatt" in vier Zügen, das auf den schwachen Bauern auf f7 zielt. Das sind im Grunde die "bitte mach das nicht"-Eröffnungen, vor denen jeder Schachlehrer am ersten Tag warnt.
+Die "Top 3 Züge"-Funktion gibt es nur bei Stockfish. Lozza, Garbochess, BetaFish und p4wn liefern jeweils nur eine Linie, deshalb wird der "Pfeile anzeigen"-Regler für sie automatisch ausgeblendet.
 
 <!--@es-->
-### ¿Sabías que? ♟️
+### Consejos de Chess Assist
+Cuanto más fuerte es el motor, más fácil te detectan. Stockfish 19 juega casi perfecto, lo que también lo hace el más detectable. Si la detección te preocupa, las versiones antiguas de Stockfish juegan de forma más humana y llaman menos la atención.
 
-El jaque mate más corto posible se da en solo dos jugadas — el "Mate del loco": 1.f3 e5 2.g4 Qh4#. Las blancas abren la diagonal directa hacia su propio rey y la dama negra entra tan tranquila.
-
-El segundo más corto es el "Mate del pastor" en cuatro jugadas, apuntando al débil peón de f7. Son básicamente las aperturas de "por favor no hagas esto" contra las que todo profesor de ajedrez advierte el primer día.
+La función "Top 3 jugadas" solo funciona con Stockfish. Lozza, Garbochess, BetaFish y p4wn devuelven una sola línea, así que el control "Flechas mostradas" se oculta automáticamente para ellos.
 
 <!--@fr-->
-### Le saviez-vous ? ♟️
+### Astuces Chess Assist
+Plus le moteur est fort, plus tu es facile à repérer. Stockfish 19 joue presque parfaitement, ce qui en fait aussi le plus détectable. Si la détection compte, les versions anciennes de Stockfish jouent de façon plus humaine et attirent moins l'attention.
 
-Le mat le plus court possible ne prend que deux coups — le « Mat de l'imbécile » : 1.f3 e5 2.g4 Qh4#. Les blancs ouvrent la diagonale droit vers leur propre roi et la dame noire s'y engouffre.
-
-Le deuxième plus court est le « Mat du berger » en quatre coups, visant le pion faible en f7. Ce sont en gros les ouvertures « s'il vous plaît ne faites pas ça » contre lesquelles tout prof d'échecs met en garde dès le premier jour.
+La fonction "Top 3 coups" ne marche qu'avec Stockfish. Lozza, Garbochess, BetaFish et p4wn ne renvoient qu'une seule ligne, donc le curseur "Flèches affichées" est masqué automatiquement pour eux.
 
 <!--@hi-->
-### क्या आप जानते हैं? ♟️
+### Chess Assist टिप्स
+इंजन जितना मज़बूत, पकड़े जाने की संभावना उतनी ज़्यादा। Stockfish 19 लगभग परफेक्ट खेलता है, जिसकी वजह से वह सबसे ज़्यादा डिटेक्ट भी होता है। अगर डिटेक्शन मायने रखता है, तो पुराने Stockfish वर्शन इंसानों जैसा खेलते हैं और कम ध्यान खींचते हैं।
 
-सबसे छोटा संभव शह-मात सिर्फ दो चालों में होता है — "Fool's Mate": 1.f3 e5 2.g4 Qh4#। सफेद अपने ही राजा तक जाने वाला विकर्ण खोल देता है और काले की वज़ीर सीधे अंदर चली आती है।
-
-दूसरा सबसे छोटा है "Scholar's Mate" जो चार चालों में होता है, जिसमें कमज़ोर f7 प्यादे को निशाना बनाया जाता है। ये मूलतः वो "कृपया ऐसा मत कीजिए" वाले ओपनिंग हैं जिनके बारे में हर शतरंज शिक्षक पहले ही दिन चेतावनी देता है।
+"Top 3 Moves" फ़ीचर सिर्फ़ Stockfish के साथ काम करता है। Lozza, Garbochess, BetaFish और p4wn एक ही लाइन देते हैं, इसलिए "Arrows shown" स्लाइडर उनके लिए अपने आप छिप जाता है।
 
 <!--@it-->
-### Lo sapevi? ♟️
+### Suggerimenti di Chess Assist
+Più forte è il motore, più sei facile da individuare. Stockfish 19 gioca quasi alla perfezione, il che lo rende anche il più rilevabile. Se il rilevamento ti preoccupa, le versioni più vecchie di Stockfish giocano in modo più umano e attirano meno attenzione.
 
-Lo scacco matto più breve possibile si ottiene in sole due mosse — il "Matto del folle": 1.f3 e5 2.g4 Dh4#. Il bianco apre la diagonale dritta verso il proprio re e la donna del nero ci si infila dentro.
-
-Il secondo più breve è il "Matto del barbiere" in quattro mosse, che prende di mira il debole pedone in f7. Sono praticamente le aperture "per favore non farlo" di cui ogni maestro di scacchi ti avverte il primo giorno.
+La funzione "Top 3 mosse" funziona solo con Stockfish. Lozza, Garbochess, BetaFish e p4wn restituiscono una sola linea, quindi lo slider "Frecce mostrate" viene nascosto automaticamente per loro.
 
 <!--@ja-->
-### ご存じでしたか？ ♟️
+### Chess Assist のヒント
+エンジンが強いほど、見つかりやすくなります。Stockfish 19 はほぼ完璧な指し手を選ぶため、最も検出されやすいエンジンでもあります。検出が気になるなら、古い Stockfish は人間らしい指し方をするので目立ちにくいです。
 
-最短のチェックメイトはわずか2手で決まります ― 「Fool's Mate（愚か者のメイト）」：1.f3 e5 2.g4 Qh4#。白が自らキングへの斜めのラインを開け、黒のクイーンがそのまま入り込むという流れです。
-
-次に短いのは「Scholar's Mate（スカラーズ・メイト）」で、弱点のf7ポーンを狙う4手詰み。チェスの先生が初日に必ず「これだけはやるな」と警告する、お馴染みの"お手本的ダメ開幕"です。
+「Top 3 Moves」機能は Stockfish 専用です。Lozza、Garbochess、BetaFish、p4wn は 1 本しか返さないため、それらを選ぶと「表示する矢印の数」スライダーは自動的に非表示になります。
 
 <!--@ko-->
-### 알고 계셨나요? ♟️
+### Chess Assist 팁
+엔진이 강할수록 더 쉽게 탐지됩니다. Stockfish 19는 거의 완벽에 가까운 수를 두기 때문에, 그만큼 탐지에도 가장 잘 걸립니다. 탐지가 신경 쓰인다면 구버전 Stockfish가 더 인간적으로 두어서 눈에 덜 띕니다.
 
-가장 빠른 체크메이트는 단 2수 만에 끝납니다 — 바로 "바보 메이트(Fool's Mate)": 1.f3 e5 2.g4 Qh4#. 백이 자기 킹으로 가는 대각선을 활짝 열어주자, 흑 퀸이 그대로 걸어 들어갑니다.
-
-두 번째로 빠른 건 "학자 메이트(Scholar's Mate)"로 4수 만에 끝나며, 약점인 f7 폰을 노립니다. 체스 선생님들이 첫날부터 "제발 이렇게는 두지 마세요"라고 경고하는 바로 그 오프닝들이죠.
+"상위 3수" 기능은 Stockfish에서만 작동합니다. Lozza, Garbochess, BetaFish, p4wn은 한 라인만 반환하므로 "표시할 화살표" 슬라이더가 자동으로 숨겨집니다.
 
 <!--@nl-->
-### Wist je dat? ♟️
+### Chess Assist-tips
+Hoe sterker de engine, hoe makkelijker je opvalt. Stockfish 19 speelt bijna perfect, en dat maakt hem ook het meest detecteerbaar. Als detectie belangrijk is, spelen oudere Stockfish-versies menselijker en trekken minder aandacht.
 
-De kortst mogelijke schaakmat duurt maar twee zetten — het "Herdersmat voor dwazen" ofwel "Fool's Mate": 1.f3 e5 2.g4 Qh4#. Wit opent de diagonaal pal naar zijn eigen koning en de dame van zwart loopt zo naar binnen.
-
-Op de tweede plaats staat het "Herdersmat" (Scholar's Mate) in vier zetten, gericht op de zwakke f7-pion. Dit zijn eigenlijk de "alsjeblieft, doe dit niet"-openingen waar elke schaakleraar je op dag één voor waarschuwt.
+De "Top 3 zetten"-functie werkt alleen met Stockfish. Lozza, Garbochess, BetaFish en p4wn geven maar één lijn terug, dus de schuif "Pijlen tonen" wordt voor hen automatisch verborgen.
 
 <!--@pl-->
-### Czy wiesz, że? ♟️
+### Porady Chess Assist
+Im silniejszy silnik, tym łatwiej Cię wykryć. Stockfish 19 gra niemal idealnie, co jednocześnie czyni go najbardziej wykrywalnym. Jeśli wykrywanie ma znaczenie, starsze wersje Stockfisha grają bardziej po ludzku i mniej rzucają się w oczy.
 
-Najkrótszy możliwy mat trwa tylko dwa ruchy — „Mat szewski głupca" (Fool's Mate): 1.f3 e5 2.g4 Qh4#. Białe otwierają diagonalę prosto do własnego króla, a hetman czarnych po prostu tam wchodzi.
-
-Drugi najkrótszy to „Mat szewski" (Scholar's Mate) w czterech ruchach, celujący w słaby pionek na f7. To w zasadzie otwarcia z kategorii „proszę, tego nie róbcie", przed którymi każdy trener szachowy ostrzega pierwszego dnia.
+Funkcja „Top 3 ruchy" działa tylko ze Stockfishem. Lozza, Garbochess, BetaFish i p4wn zwracają tylko jedną linię, więc suwak „Pokazywane strzałki" jest dla nich automatycznie ukrywany.
 
 <!--@pt-->
-### Você sabia? ♟️
+### Dicas do Chess Assist
+Quanto mais forte o motor, mais fácil você é detectado. O Stockfish 19 joga quase perfeito, o que também o torna o mais detectável. Se detecção importa, versões antigas do Stockfish jogam mais como humanos e chamam menos atenção.
 
-O xeque-mate mais curto possível acontece em apenas dois lances — o "Mate do Tolo": 1.f3 e5 2.g4 Qh4#. As brancas abrem a diagonal direto para o próprio rei e a dama das pretas entra sem nem pedir licença.
-
-O segundo mais curto é o "Mate do Pastor", em quatro lances, mirando no peão fraco de f7. São basicamente as aberturas "por favor, não faça isso" contra as quais todo professor de xadrez avisa no primeiro dia.
+O recurso "Top 3 Lances" só funciona com o Stockfish. Lozza, Garbochess, BetaFish e p4wn retornam só uma linha, então o controle "Setas mostradas" é ocultado automaticamente para eles.
 
 <!--@ru-->
-### А вы знали? ♟️
+### Советы Chess Assist
+Чем сильнее движок, тем легче вас заметить. Stockfish 19 играет почти идеально, что делает его и самым заметным для детекторов. Если детект важен, старые версии Stockfish играют по-человечески и привлекают меньше внимания.
 
-Самый короткий возможный мат ставится всего за два хода — «детский мат дураков»: 1.f3 e5 2.g4 Qh4#. Белые открывают диагональ прямо к собственному королю, и чёрный ферзь спокойно туда заходит.
-
-Второй по скорости — «детский мат» в четыре хода, бьющий по слабой пешке f7. Это, по сути, те самые дебюты из серии «пожалуйста, так не делайте», про которые любой тренер по шахматам предупреждает на первом же занятии.
+Функция «Топ-3 хода» работает только со Stockfish. Lozza, Garbochess, BetaFish и p4wn возвращают только одну линию, поэтому ползунок «Показывать стрелки» для них скрывается автоматически.
 
 <!--@tr-->
-### Biliyor muydunuz? ♟️
+### Chess Assist ipuçları
+Motor ne kadar güçlüyse, fark edilmen o kadar kolay. Stockfish 19 neredeyse mükemmel oynar, bu da onu en tespit edilebilir seçenek yapar. Tespit önemliyse, eski Stockfish sürümleri daha insansı oynar ve daha az dikkat çeker.
 
-Mümkün olan en kısa şah mat sadece iki hamlede gerçekleşir — "Budala Matı": 1.f3 e5 2.g4 Qh4#. Beyaz, kendi şahına giden çaprazı açar ve siyahın veziri doğrudan içeri yürür.
-
-İkinci en kısa olan ise dört hamlelik "Çoban Matı"dır ve zayıf f7 piyonunu hedef alır. Bunlar temelde her satranç öğretmeninin daha ilk günden "sakın böyle yapmayın" diye uyardığı açılışlardır.
+"İlk 3 Hamle" özelliği yalnızca Stockfish ile çalışır. Lozza, Garbochess, BetaFish ve p4wn tek bir çizgi döndürdüğünden, "Gösterilen oklar" kaydırıcısı onlar için otomatik olarak gizlenir.
 
 <!--@uk-->
-### А ви знали? ♟️
+### Поради Chess Assist
+Чим сильніший рушій, тим легше вас помітити. Stockfish 19 грає майже ідеально, що робить його і найпомітнішим для детекторів. Якщо детект важливий, старі версії Stockfish грають по-людськи й привертають менше уваги.
 
-Найкоротший можливий мат робиться всього за два ходи — "дитячий мат дурня" (Fool's Mate): 1.f3 e5 2.g4 Qh4#. Білі відкривають діагональ прямо до власного короля, і чорний ферзь спокійно туди заходить.
-
-Другий за швидкістю — "дитячий мат" (Scholar's Mate) у чотири ходи, який б'є по слабкій пішаку f7. Це по суті ті дебюти з категорії "будь ласка, не роби так", про які кожен тренер із шахів попереджає в перший же день.
+Функція «Топ-3 ходи» працює лише зі Stockfish. Lozza, Garbochess, BetaFish і p4wn повертають лише одну лінію, тож повзунок «Показувати стрілки» для них приховується автоматично.
 
 <!--@zh-->
-### 你知道吗？♟️
+### Chess Assist 小贴士
+引擎越强，你越容易被发现。Stockfish 19 下得接近完美，但也因此最容易被检测到。如果介意检测，老版本的 Stockfish 下得更像人类，不那么显眼。
 
-最短的将杀只需两步——"愚人将杀"（Fool's Mate）：1.f3 e5 2.g4 Qh4#。白方自己把通往王的斜线敞开，黑方皇后直接走进去。
-
-第二短的是四步"学者将杀"（Scholar's Mate），专攻薄弱的 f7 兵。这俩基本就是每位象棋老师第一天就会警告"千万别这么下"的开局。
+"前 3 步"功能仅对 Stockfish 可用。Lozza、Garbochess、BetaFish 和 p4wn 只返回一条线路，所以"显示箭头"滑块对它们会自动隐藏。

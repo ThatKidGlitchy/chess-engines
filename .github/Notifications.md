@@ -1,4 +1,3 @@
-<!--@nocache-->
 <!--@en-->
 ### Chess Assist tips
 The stronger the engine, the easier you are to spot. Stockfish 19 plays close to perfect, which also makes it the most detectable. If detection matters, older Stockfish versions play more like a human and draw less attention.
